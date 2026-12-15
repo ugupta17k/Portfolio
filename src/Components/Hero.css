@@ -8,7 +8,7 @@ body {
 }
 
 .portfolio-shell {
-  --column-width: 1200px;
+  --column-width: 960px;
   --surface: #171819;
   --panel: #1d1f20;
   --line: #303234;
@@ -24,7 +24,7 @@ body {
   --dock-line: #3b3e40;
   --control-line: #404345;
   --display: "DM Sans", Inter, system-ui, sans-serif;
-  --inset: clamp(18px, 3vw, 34px);
+  --inset: clamp(18px, 2.5vw, 24px);
   width: min(var(--column-width), calc(100% - 56px));
   min-height: 100vh;
   margin: 0 auto;
@@ -135,7 +135,7 @@ html[data-theme="light"] {
   stroke-linejoin: round;
 }
 
-@media (min-width: 1380px) {
+@media (width >= 1140px) {
   .theme-toggle {
     position: absolute;
     top: calc(100% + 10px);
@@ -145,11 +145,11 @@ html[data-theme="light"] {
 }
 
 .landscape {
-  --landscape-height: clamp(210px, 25vw, 312px);
   --snow-travel: calc(min(var(--column-width), 100vw) + 40px);
   position: relative;
   isolation: isolate;
-  height: var(--landscape-height);
+  min-height: 210px;
+  aspect-ratio: 4 / 1;
   overflow: hidden;
   background: #102529;
 }
@@ -264,7 +264,7 @@ html[data-theme="light"] {
   to { transform: translate(var(--snow-travel), var(--flake-drift)) rotate(calc(var(--flake-angle) + 435deg)) scaleY(0.75); opacity: 0; }
 }
 
-.profile { padding-block: clamp(24px, 3.2vw, 42px) 30px; }
+.profile { padding-block: clamp(24px, 3.2vw, 32px) 30px; }
 
 .profile-heading { display: flex; align-items: center; gap: clamp(14px, 2vw, 24px); }
 
@@ -571,7 +571,7 @@ html[data-theme="light"] {
 .home-footer { display: grid; justify-content: center; padding-block: 30px; text-align: center; }
 .home-footer a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
-@media (width < 1380px) {
+@media (width < 1140px) {
   .portfolio-shell { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 
   .site-dock {

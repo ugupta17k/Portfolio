@@ -2,7 +2,7 @@
 
 ## Brief and reference
 
-Ujjwal Gupta’s portfolio presents his current AI Engineer internship alongside his full-stack projects and DevOps skills. The desktop column caps at 1,200 px. The profile begins below the animated landscape, with the name, role, and location grouped together. The gutters use faint white dots in dark mode and faint black dots in light mode. Home and Projects share a fixed right-side dock that moves to the bottom on narrower screens. On Home, the highlight follows the section in view as the page scrolls. The Projects route retains the full project list.
+Ujjwal Gupta’s portfolio presents his current AI Engineer internship alongside his full-stack projects and DevOps skills. The desktop column caps at 960 px and the landscape uses a 4:1 aspect ratio. The profile begins below the animated landscape, with the name, role, and location grouped together. The gutters use faint white dots in dark mode and faint black dots in light mode. Home and Projects share a fixed right-side dock that moves to the bottom on narrower screens. On Home, the highlight follows the section in view as the page scrolls. The Projects route retains the full project list.
 
 The [Narsi portfolio](https://www.narsi.xyz/) and supplied screenshot informed the banner placement, subdued colors, and compact profile hierarchy. The existing portrait, original Himalayan scene, page layout, and typography give Ujjwal’s portfolio its own identity.
 
