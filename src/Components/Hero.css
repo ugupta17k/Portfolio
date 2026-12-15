@@ -80,10 +80,10 @@ html[data-theme="light"] {
 
 .site-nav {
   display: grid;
-  gap: 5px;
-  padding: 5px;
+  gap: 4px;
+  padding: 4px;
   border: 1px solid var(--dock-line);
-  border-radius: 28px;
+  border-radius: 25px;
   background: var(--dock);
   box-shadow: 0 2px 12px #0002, 0 0 0 2px var(--surface);
 }
@@ -91,8 +91,8 @@ html[data-theme="light"] {
 .dock-action {
   position: relative;
   display: grid;
-  width: 44px;
-  min-height: 44px;
+  width: 40px;
+  min-height: 40px;
   place-items: center;
   border-radius: 50%;
   color: var(--muted);
@@ -126,8 +126,8 @@ html[data-theme="light"] {
 .dock-action:focus-visible span { opacity: 1; }
 
 .dock-action svg {
-  width: 19px;
-  height: 19px;
+  width: 17px;
+  height: 17px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.65;
@@ -578,10 +578,10 @@ html[data-theme="light"] {
     top: auto;
     bottom: calc(9px + env(safe-area-inset-bottom));
     left: 50%;
-    width: min(384px, calc(100% - 20px));
+    width: min(360px, calc(100% - 24px));
     grid-template-columns: minmax(0, 5fr) minmax(44px, 1fr);
     gap: 4px;
-    padding: 5px;
+    padding: 4px;
     transform: translateX(-50%);
     border: 1px solid var(--dock-line);
     border-radius: 16px;
@@ -601,6 +601,7 @@ html[data-theme="light"] {
 
   .dock-action {
     width: 100%;
+    min-height: 44px;
     align-content: center;
     gap: 3px;
     border-radius: 9px;
@@ -618,7 +619,7 @@ html[data-theme="light"] {
     opacity: 1;
   }
 
-  .dock-action svg { width: 17px; height: 17px; }
+  .dock-action svg { width: 16px; height: 16px; }
 }
 
 @media (max-width: 760px) {
