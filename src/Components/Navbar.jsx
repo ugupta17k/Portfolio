@@ -9,6 +9,7 @@ const links = [
   },
   {
     name: "Experience",
+    shortName: "Work",
     href: "#experience",
     sectionId: "experience",
     icon: <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18m-10 0v2h2v-2" /></>,
@@ -76,10 +77,11 @@ const Navbar = ({ isProjects, theme, onToggleTheme }) => {
   return (
     <div className="site-dock">
       <nav className="site-nav" aria-label="Main navigation">
-        {links.map(({ name, href, icon }) => (
-          <a className="dock-action" key={href} href={href} aria-current={current === href ? (href === "#/" || isProjects ? "page" : "location") : undefined}>
+        {links.map(({ name, shortName, href, icon }) => (
+          <a className="dock-action" key={href} href={href} aria-label={name} aria-current={current === href ? (href === "#/" || isProjects ? "page" : "location") : undefined}>
             <svg viewBox="0 0 24 24" aria-hidden="true">{icon}</svg>
-            <span>{name}</span>
+            <span className={shortName ? "dock-label-full" : undefined}>{name}</span>
+            {shortName && <span className="dock-label-short">{shortName}</span>}
           </a>
         ))}
       </nav>
